@@ -1,0 +1,6 @@
+-- Query 8: Average grade given by a specific teacher across all their subjects.
+SELECT AVG(g.grade) AS avg_grade
+FROM grades g
+JOIN subjects sub ON g.subject_id = sub.id
+JOIN teachers t ON sub.teacher_id = t.id
+WHERE t.id = 2;
